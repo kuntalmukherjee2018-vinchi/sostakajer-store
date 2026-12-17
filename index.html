@@ -30,7 +30,7 @@
   const q=search.value.trim().toLowerCase(), cat=filter.value;
   const shown=products.filter(p=>(!cat||p.category===cat)&&(!q||[p.name,p.category,p.description].join(' ').toLowerCase().includes(q)));
   if(!shown.length){grid.innerHTML='<p class="empty-products">'+(products.length?'No matching products found.':'Our product collection is being prepared. Verified product links will be added soon.')+'</p>';return;}
-  grid.innerHTML=shown.map(p=>'<article class="product-card">'+(p.image?'<img loading="lazy" src="'+p.image.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'" alt="">':'')+'<h3>'+escapeHtml(p.name)+'</h3><p>'+escapeHtml(p.description||'')+'</p>'+(p.price?'<p class="price">'+escapeHtml(p.price)+'</p>':'')+'<a class="btn" href="'+safeUrl(p.url)+'" target="_blank" rel="noopener sponsored">VIEW DEAL →</a></article>').join('');
+  grid.innerHTML=shown.map(p=>'<article class="product-card">'+(p.image?'<img loading="lazy" src="'+p.image.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'" alt="">':'')+'<h3>'+escapeHtml(p.name)+'</h3><p>'+escapeHtml(p.description||'')+'</p>'+(p.price?'<p class="price">'+escapeHtml(p.price)+'</p>':'')+(p.url?'<a class="btn" href="'+safeUrl(p.url)+'" target="_blank" rel="noopener sponsored">VIEW DEAL →</a>':'<span class="note">Affiliate link coming soon</span>')+'</article>').join('');
  }
  function escapeHtml(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
  function safeUrl(s){try{const u=new URL(s);return ['https:'].includes(u.protocol)?u.href:'#';}catch(e){return '#';}}
