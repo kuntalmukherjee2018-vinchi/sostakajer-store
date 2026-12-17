@@ -1,26 +1,110 @@
 [
   {
-    "name": "Lifelong USB Rechargeable Wireless Electric Chopper",
-    "category": "Home & Kitchen",
-    "description": "Compact rechargeable chopper for everyday food preparation. Check seller specifications and reviews before buying.",
-    "price": "₹549 (listed price; may change)",
-    "image": "",
+    "name": "Noise Buds VS102 Plus – 70H Playtime",
+    "category": "Electronics",
+    "description": "Wireless earbuds. Check device compatibility, warranty and seller reviews.",
+    "price": "₹1,099",
+    "merchant": "Amazon.in",
+    "rating": "3.7/5 (2,100 reviews)",
     "url": ""
   },
   {
-    "name": "YANCORP Multipurpose Cooking Gadget",
-    "category": "Home & Kitchen",
-    "description": "Budget kitchen helper for everyday cooking tasks. Confirm the exact functions and dimensions on the seller page.",
-    "price": "₹513 (listed price; may change)",
-    "image": "",
+    "name": "Kratos Star Buds TWS Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Budget true-wireless earbuds. Verify battery and return policy before purchase.",
+    "price": "₹499",
+    "merchant": "Amazon.in",
+    "rating": "Not supplied",
     "url": ""
   },
   {
-    "name": "Home One Mini Food Processor",
+    "name": "Realme Buds T110 with AI ENC",
+    "category": "Electronics",
+    "description": "Branded wireless earbuds with AI ENC for calls.",
+    "price": "₹1,699",
+    "merchant": "Amazon.in",
+    "rating": "4.4/5 (4,200 reviews)",
+    "url": ""
+  },
+  {
+    "name": "XYXX Men's Cotton Crew Neck T-Shirt",
+    "category": "Fashion",
+    "description": "Regular-fit cotton crew-neck T-shirt.",
+    "price": "₹386",
+    "merchant": "Amazon.in",
+    "rating": "4.6/5 (356 reviews)",
+    "url": ""
+  },
+  {
+    "name": "Jockey Solid Men's Round Neck T-Shirt",
+    "category": "Fashion",
+    "description": "Everyday men's round-neck T-shirt.",
+    "price": "₹799",
+    "merchant": "AJIO",
+    "rating": "4.2/5 (93 reviews)",
+    "url": ""
+  },
+  {
+    "name": "Amazon Brand Solimo Glass Storage Containers – Set of 6",
     "category": "Home & Kitchen",
-    "description": "Compact mini food-preparation gadget. Product design or colour may vary; verify details with the seller.",
-    "price": "₹179 (listed price; may change)",
-    "image": "",
+    "description": "Glass food-storage container set; confirm size and lid details.",
+    "price": "₹479",
+    "merchant": "Amazon.in",
+    "rating": "Not supplied",
+    "url": ""
+  },
+  {
+    "name": "Happy Cove Kitchen Container Set",
+    "category": "Home & Kitchen",
+    "description": "Stackable pantry and fridge storage containers.",
+    "price": "₹649",
+    "merchant": "Amazon.in",
+    "rating": "Not supplied",
+    "url": ""
+  },
+  {
+    "name": "Milton Aura 1000 Thermosteel Water Bottle",
+    "category": "Lifestyle",
+    "description": "Insulated steel bottle for everyday use.",
+    "price": "₹1,072",
+    "merchant": "Milton.in",
+    "rating": "4.5/5 (247 reviews)",
+    "url": ""
+  },
+  {
+    "name": "Pexpo Go24 Hot & Cold Thermosteel Bottle",
+    "category": "Lifestyle",
+    "description": "Insulated water bottle; verify size and warranty.",
+    "price": "₹849",
+    "merchant": "Flipkart",
+    "rating": "4.5/5 (95 reviews)",
+    "url": ""
+  },
+  {
+    "name": "ALYV Natural Rubber Resistance Bands – Set of 5",
+    "category": "Sports & Fitness",
+    "description": "Stackable resistance bands for home workouts.",
+    "price": "₹299",
+    "merchant": "Amazon.in",
+    "rating": "Not supplied",
+    "url": ""
+  },
+  {
+    "name": "Panathletic Fitness Loop Bands – Set of 5",
+    "category": "Sports & Fitness",
+    "description": "Loop bands for stretching and exercise.",
+    "price": "₹185",
+    "merchant": "Amazon.in",
+    "rating": "Not supplied",
+    "url": ""
+  },
+  {
+    "name": "Cetaphil Gentle Skin Cleanser",
+    "category": "Beauty & Care",
+    "description": "Popular gentle cleanser; check skin suitability and seller listing.",
+    "price": "Check seller",
+    "merchant": "Amazon.in",
+    "rating": "Not supplied",
     "url": ""
   }
 ]
